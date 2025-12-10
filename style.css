@@ -1,0 +1,160 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #eef3ff;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: #0d1b3d;
+    color: white;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.nav-links a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+    color: #00e0ff;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(120deg, #005bea, #00c6fb);
+    color: white;
+}
+
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.btn-group {
+    margin-top: 25px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: white;
+    color: #005bea;
+}
+
+.btn-primary:hover {
+    background: #e5e5e5;
+}
+
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #005bea;
+}
+
+/* Card Container */
+.content-card {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+}
+
+/* Titles */
+.title {
+    text-align: center;
+    font-size: 32px;
+    color: #005bea;
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 22px;
+    color: #005bea;
+    margin-top: 25px;
+}
+
+/* Skills Box */
+.skills-box span {
+    display: inline-block;
+    background: #005bea;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+    margin: 6px;
+    font-size: 14px;
+}
+
+/* Bio Table */
+.bio-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.bio-table th {
+    background: #005bea;
+    color: white;
+    padding: 12px;
+    width: 30%;
+}
+
+.bio-table td {
+    padding: 12px;
+    background: #f8faff;
+}
+
+.bio-table tr:nth-child(even) td {
+    background: #eaf1ff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0d1b3d;
+    color: white;
+    margin-top: 40px;
+    font-size: 14px;
+}
